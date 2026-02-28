@@ -1,0 +1,17 @@
+{
+  "description": "Intercepts WebSearch calls and routes through Perplexity API",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "WebSearch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ${CLAUDE_PLUGIN_ROOT}/hooks/websearch-hook.mjs",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

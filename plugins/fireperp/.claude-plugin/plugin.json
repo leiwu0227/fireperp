@@ -1,0 +1,5 @@
+{
+  "name": "fireperp",
+  "description": "Web search via Perplexity API with automatic WebSearch fallback",
+  "version": "1.0.0"
+}

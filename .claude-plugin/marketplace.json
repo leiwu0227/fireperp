@@ -1,0 +1,12 @@
+{
+  "name": "fireperp",
+  "description": "Perplexity-powered web search for Claude Code",
+  "plugins": [
+    {
+      "name": "fireperp",
+      "description": "Intercepts WebSearch with Perplexity API, falls back to WebSearch on failure",
+      "version": "1.0.0",
+      "source": "./plugins/fireperp"
+    }
+  ]
+}
