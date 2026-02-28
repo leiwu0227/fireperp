@@ -1,6 +1,10 @@
 {
   "name": "fireperp",
   "description": "Perplexity-powered web search for Claude Code",
+  "owner": {
+    "name": "lei",
+    "email": "leiwu0227@gmail.com"
+  },
   "plugins": [
     {
       "name": "fireperp",
